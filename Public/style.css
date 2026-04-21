@@ -1,0 +1,104 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #acb6e5);
+    padding: 20px;
+}
+/* Container */
+.container{
+    max-width: 600px;
+    margin: auto;
+}
+
+/* Heading */
+h3{
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Chat Card */
+.chat{
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Chat Info */
+.chat p{
+    margin: 5px 0;
+}
+
+/* Message Bubble */
+.message{
+    background: #dcf8c6;
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 70%;
+    margin: 10px 0;
+}
+
+/* Buttons */
+button{
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: #25d366;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover{
+    background-color: #1ebe5d;
+}
+
+/* Delete button */
+form[action*="DELETE"] button{
+    background-color: #ff4d4d;
+}
+
+form[action*="DELETE"] button:hover{
+    background-color: #e60000;
+}
+
+/* Input fields */
+input, textarea{
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+}
+
+/* Forms */
+form{
+    margin-top: 10px;
+}
+
+/* Edit + Delete buttons spacing */
+.message form{
+    display: inline-block;
+    margin-right: 10px;
+}
+
+/* New Chat Button */
+.top-btn{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+/* Links (optional later) */
+a{
+    text-decoration: none;
+}
