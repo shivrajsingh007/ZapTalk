@@ -10,14 +10,19 @@
     <div class="container">
         <h3>New Chat</h3>
 
-        <form method="POST" action="/chats">
+        <form method="POST" action="/chats" class="chat-form">
+
+            <label>From</label>
             <input name="from" placeholder="Your name" required />
 
-            <textarea name="message" placeholder="Write message..." required></textarea>
+            <label>Message</label>
+            <textarea name="message" placeholder="Write your message..." required></textarea>
 
+            <label>To</label>
             <input name="to" placeholder="Send to..." required />
 
-            <button>Send</button>
+            <button type="submit">Send</button>
+
         </form>
     </div>
 </body>
